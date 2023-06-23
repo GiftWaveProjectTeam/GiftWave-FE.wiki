@@ -36,6 +36,7 @@ next 13 부터는 create next app 으로 프로젝트 파일 생성시 app direc
 
 따라서 next 설정파일을 다음과 같이 변경해주었다.
 
+next.config.js
 ```tsx
 const { createVanillaExtractPlugin } = require("@vanilla-extract/next-plugin");
 const withVanillaExtract = createVanillaExtractPlugin();
